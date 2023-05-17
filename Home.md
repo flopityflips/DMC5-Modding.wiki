@@ -60,8 +60,74 @@ _**This page is currently a work in progress**_
 ### _[[Blender Chain Tool]](https://github.com/alphazolam/RE-Chain-Editor)_
 > Requires Noesis, the RE Engine Noesis Script, and the RE Mesh Toolbox. Used to create or edit `.chain` physics files in Blender 2.8 or later.
 
- 
+## Materials:
+### _[[MDF Manager and Editor]](https://bit.ly/3xpNJum)_
+> Used to simply and easily edit Material Definition Files (`.mdf`) for RE Engine games.
+
+### _[[Material Swapper]](https://bit.ly/3mHWzyR)_
+> Allows for simply swapping materials between RE Engine games. Not all `.mmtr` files are compatible with DMC5.
+
+## Visual Effects:
+### _[[EFX Color Editor]](https://infernalwarks.boards.net/thread/260/tool-efx-color-editor)_
+> A tool to change the color of various effects.
+
+### _[[EFX Swapper]](https://bit.ly/3i8JEGV)_
+> Swaps data between two `.efx` files.
+
+## Text:
+### _[[Message Tool]](https://bit.ly/3zwFQGh)_
+> Can convert `.msg` files an editable `.txt` file that can be converted back into `.msg` and put in the game.
+
+### _[[Font Tool]](https://bit.ly/3Qfjqze)_
+> Replaces the game fonts with an imported font.
+
+## Audio:
+### _[[Ringing Bloom]](https://bit.ly/3xjXScd)_
+> Imports and exports the `.pck` and `.bnk` audio files to editable `.wem` files. Used for editing sound effects, voice lines.
+
+### _[[Fusion Tools]](https://bit.ly/3O8iHxR)_
+> Functions similarly to Ringing Bloom but is more robust. Mainly useful for converting `.wem` files to `.wav` and for editing music & music loop points, music length, and music transitions/fades.
+
+## Hex Editor Templates:
+
+> [010 Editor](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiU-uCD8vz-AhUBpokEHXkuDaUQjBB6BAgIEAE&url=https%3A%2F%2Fwww.sweetscape.com%2Fdownload%2F010editor%2F&usg=AOvVaw3FTnSLt1txXbT7Rgy5lr7-) is an in depth hex editor. It is currently used to modify various proprietary files for more complex and robust mods.
+
+### _[[MDF Template]](https://bit.ly/3oKpuU1)_
+### _[[RSZ Template]](https://bit.ly/3O8FppD)_
+>Compatible with multiple file formats: `.scn`, `.pfb`, `.rcol`, `.user`, `.bhvt`, `.motfsm`, `.fsmv2`
+### _[[MESH Template]](https://bit.ly/3NPgB6n)_
+### _[[TML/CLIP Template]](https://bit.ly/3OaOYnY)_
+### _[[CHAIN Template]](https://bit.ly/3mCAyl1)_
+### _[[GUI Template]](https://bit.ly/3mAUTqV)_
+### _[[MOTLIST Template]](https://bit.ly/3tv0VNC)_
+### _[[EFX Template]](https://bit.ly/3JoaNiG)_
+### _[[EFX Template]](https://bit.ly/3JoaNiG)_
+
+## Additional Tools and Resources:
+### _[[RE Framework]](https://bit.ly/3OvloLk)_
+> Used to install and create a variety of `.lua` scripts to modify various aspects of the game.
+
+### _[[EMV Engine]](https://bit.ly/3BsWRlH)_
+> Requires RE FRamework. Serves a variety of functions including but not limited to: 
+> * Viewing animations via the gallery, viewing and edited loaded files within any given area
+> * Spawning enemies and game objects
+> * Viewing chain physics in real time in the game
+> * Viewing and editing `.rsz` files in the game, viewing and editing
+> * Viewing, swapping, and editing material data in the game in real time.
+> * Posing models
+> * Viewing various actions & creating an executable sequence of actions (similar to a TAS)
+
+### _[[Backup Denuvo-less DMC5 .exe Files from Previous Updates]](https://infernalwarks.boards.net/thread/127/backup-tutorial-devil-cry-exe)
+> Used for downpatching the game. Useful for using old mods that were never updated to work with newer game versions.
 
 
+### _[[Backup Character, Voice, Weapon, and Enemy Files]](https://infernalwarks.boards.net/thread/54/resources-character-voice-weapon-enemy)_
 
+### _[[.chain Files from Other RE Engine Games]](https://infernalwarks.boards.net/thread/621/resources-chain-files-engine-games)_
+
+### _[[.mdf and .mmtr Files from other RE Engine Games That are Compatible with DMC5]](https://infernalwarks.boards.net/thread/547/backup-files-resources-materials-engine)_
+
+### _[[Material with a Psuedo-Cel-Shaded Effect for Anime/Cartoon Models]](https://bit.ly/3M8WmRi)_
+
+### _[[Models from Other Games]](https://bit.ly/2H5DuRu)_
 
