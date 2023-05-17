@@ -57,7 +57,7 @@ _**This page is currently a work in progress**_
 ### _[[Blender RE Mesh Toolbox]](https://bit.ly/3AwftiF)_
 > A plugin used to automate certain actions such as removing/adding bone numbers. Requires Blender 2.8 or later.
 
-### _[[Blender Chain Tool]](https://github.com/alphazolam/RE-Chain-Editor)
+### _[[Blender Chain Tool]](https://github.com/alphazolam/RE-Chain-Editor)_
 > Requires Noesis, the RE Engine Noesis Script, and the RE Mesh Toolbox. Used to create or edit `.chain` physics files in Blender 2.8 or later.
 
  
