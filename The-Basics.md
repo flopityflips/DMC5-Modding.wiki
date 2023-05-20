@@ -1,4 +1,4 @@
-# How to Extract the Files:
+# How to Extract the Files
 1. Extract the RE Tool archive to a folder where you can easily find it. Delete the file `re2_pak_names_release.list` and replace it with `dmc5_pak_names_release.list`
 2. Right click `extract-pak.bat` and select the `Open With` option. From there, select Notepad.
 3. By default, the third line should read `.\REtool.exe -h re2_pak_names_release.list -x -skipUnknowns %1`. Change the `re2_pak_names_release.list` to `dmc5_pak_names_release.list`. Save the file.
@@ -9,7 +9,7 @@
 
 > * If you wish to extract the files for the Vergil DLC, drag and drop `re_chunk_000.pak.patch.005.pak` onto `extract-pak.bat`. This will create a folder of extracted assets called `re_chunk_000.pak.patch_005`. To replace the old files with the updated files, cut the `natives` folder from the `re_chunk_000.pak.patch_005` and paste it into the `re_chunk_000` folder.
 
-# File Formats:
+# File Formats
 * `.pak`: Proprietary archives containing all of the assets used in the game.
 
 * `.tex`: 2D image files of textures. The 3 main types of textures are `ALBM`, `NRMR`, and `ATOS`.
